@@ -1,0 +1,50 @@
+[
+  {
+    "kode": "PIPA-001",
+    "nama": "Pipa PVC AW 1/2 inch",
+    "kategori": "Pipa",
+    "merk": "[Merk]",
+    "spesifikasi": ["Ukuran 1/2 inch", "Panjang 4 meter", "Tipe AW"],
+    "gambar": "img/placeholder.svg"
+  },
+  {
+    "kode": "PIPA-002",
+    "nama": "Pipa PVC D 3 inch",
+    "kategori": "Pipa",
+    "merk": "[Merk]",
+    "spesifikasi": ["Ukuran 3 inch", "Panjang 4 meter", "Tipe D"],
+    "gambar": "img/placeholder.svg"
+  },
+  {
+    "kode": "PLY-001",
+    "nama": "Plywood 9 mm",
+    "kategori": "Plywood",
+    "merk": "[Merk]",
+    "spesifikasi": ["Tebal 9 mm", "122 x 244 cm"],
+    "gambar": "img/placeholder.svg"
+  },
+  {
+    "kode": "PLY-002",
+    "nama": "Plywood 18 mm",
+    "kategori": "Plywood",
+    "merk": "[Merk]",
+    "spesifikasi": ["Tebal 18 mm", "122 x 244 cm"],
+    "gambar": "img/placeholder.svg"
+  },
+  {
+    "kode": "HPL-001",
+    "nama": "HPL motif kayu [nama motif]",
+    "kategori": "HPL",
+    "merk": "TACO",
+    "spesifikasi": ["122 x 244 cm", "Tebal 0,7 mm", "Finishing [doff/glossy]"],
+    "gambar": "img/placeholder.svg"
+  },
+  {
+    "kode": "SMN-001",
+    "nama": "Semen 50 kg",
+    "kategori": "Semen",
+    "merk": "[Merk]",
+    "spesifikasi": ["Isi 50 kg", "Tipe PCC"],
+    "gambar": "img/placeholder.svg"
+  }
+]

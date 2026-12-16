@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PT. Esa Jaya — Distributor Bahan Bangunan</title>
+  <meta name="description" content="PT. Esa Jaya — distributor pipa, plywood, HPL dan semen. Lihat katalog produk dan hubungi sales kami lewat WhatsApp.">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a href="#beranda" class="brand">
+        <img src="img/logo.svg" alt="" width="36" height="36">
+        <span>PT. Esa Jaya</span>
+      </a>
+      <nav aria-label="Menu utama">
+        <a href="#produk">Produk</a>
+        <a href="#tentang">Tentang</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="beranda" class="hero">
+      <div class="wrap">
+        <p class="eyebrow">Distributor bahan bangunan</p>
+        <h1>Pipa, plywood, HPL dan semen untuk toko dan proyek Anda</h1>
+        <p class="lead">Stok terjaga, pengiriman ke seluruh area, dan sales yang siap membantu.</p>
+        <div class="hero-cta">
+          <a href="#produk" class="btn btn-primary">Lihat katalog</a>
+          <a class="btn btn-ghost js-wa" data-pesan="Halo PT. Esa Jaya, saya ingin bertanya tentang produk." href="#" rel="noopener noreferrer" target="_blank">Chat WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="produk" class="section">
+      <div class="wrap">
+        <h2>Katalog produk</h2>
+        <div class="filters">
+          <label class="visually-hidden" for="cari">Cari produk</label>
+          <input id="cari" type="search" placeholder="Cari nama atau kode produk…" maxlength="60" autocomplete="off">
+          <div id="kategori" class="chips" role="group" aria-label="Filter kategori"></div>
+        </div>
+        <p id="jumlah" class="muted" aria-live="polite"></p>
+        <div id="daftar-produk" class="grid"></div>
+        <noscript><p>Aktifkan JavaScript untuk melihat katalog, atau hubungi kami lewat WhatsApp.</p></noscript>
+      </div>
+    </section>
+
+    <section id="tentang" class="section alt">
+      <div class="wrap two-col">
+        <div>
+          <h2>Tentang kami</h2>
+          <p>[Isi profil singkat perusahaan: tahun berdiri, wilayah layanan, merk yang didistribusikan, dan keunggulan.]</p>
+        </div>
+        <ul class="stats">
+          <li><strong>[xx]</strong><span>tahun berpengalaman</span></li>
+          <li><strong>[xxx]</strong><span>toko mitra</span></li>
+          <li><strong>[x]</strong><span>cabang / gudang</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="kontak" class="section">
+      <div class="wrap">
+        <h2>Kontak &amp; cabang</h2>
+        <div class="grid contacts">
+          <article class="card">
+            <h3>Kantor pusat</h3>
+            <p>[Alamat lengkap]<br>[Kota]</p>
+            <p class="muted">Senin–Sabtu, 08.00–16.00</p>
+            <a class="btn btn-primary js-wa" data-pesan="Halo PT. Esa Jaya, saya ingin bertanya." href="#" rel="noopener noreferrer" target="_blank">WhatsApp</a>
+          </article>
+          <article class="card">
+            <h3>[Nama cabang]</h3>
+            <p>[Alamat lengkap]<br>[Kota]</p>
+            <p class="muted">Senin–Sabtu, 08.00–16.00</p>
+            <a class="btn btn-primary js-wa" data-pesan="Halo PT. Esa Jaya cabang [nama], saya ingin bertanya." href="#" rel="noopener noreferrer" target="_blank">WhatsApp</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap">
+      <p>© <span id="tahun"></span> PT. Esa Jaya. Hak cipta dilindungi.</p>
+      <p><a href="privasi.html">Kebijakan privasi</a></p>
+    </div>
+  </footer>
+
+  <a class="wa-float js-wa" data-pesan="Halo PT. Esa Jaya, saya ingin bertanya tentang produk." href="#" rel="noopener noreferrer" target="_blank" aria-label="Chat WhatsApp">WA</a>
+
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://www.esajaya.co.id/sitemap.xml
