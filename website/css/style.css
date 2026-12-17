@@ -1,6 +1,6 @@
 :root {
-  --biru: #0b5cab;
-  --biru-tua: #083f75;
+  --biru: #2f4fd1;
+  --biru-tua: #2b2a9e;
   --hijau-wa: #1fa855;
   --teks: #1f2933;
   --abu: #616e7c;
@@ -38,7 +38,7 @@ h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
   background: rgba(255,255,255,.95); border-bottom: 1px solid var(--garis);
   backdrop-filter: blur(6px);
 }
-.topbar-inner { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+.topbar-inner { display: flex; align-items: center; justify-content: space-between; gap: .75rem; height: 64px; }
 .brand { display: flex; align-items: center; gap: .6rem; font-weight: 700; color: var(--teks); text-decoration: none; }
 .topbar nav { display: flex; gap: 1.25rem; }
 .topbar nav a { color: var(--teks); text-decoration: none; font-weight: 500; }
@@ -47,7 +47,7 @@ h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
 /* Hero */
 .hero {
   padding: 5rem 0 4rem;
-  background: linear-gradient(135deg, var(--biru-tua), var(--biru));
+  background: linear-gradient(135deg, #3b1f9a 0%, var(--biru-tua) 35%, #1f7fe0 100%);
   color: #fff;
 }
 .hero h1 { font-size: clamp(1.9rem, 5vw, 3rem); max-width: 18ch; }

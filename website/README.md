@@ -10,7 +10,7 @@ Tidak ada database, login atau formulir, jadi celah serangannya kecil.
 |---|---|
 | `js/config.js` | Nomor WhatsApp sales (format `628xxxx`) |
 | `data/produk.json` | Daftar produk asli (lihat format di bawah) |
-| `img/` | Foto produk (`.webp`/`.jpg`, ± 800×600) dan logo asli (`logo.svg`) |
+| `img/` | Foto produk (`.webp`, ± 900×900). Logo sudah dipasang (`logo-96.webp`, `favicon-32.png`, `apple-touch-icon.png`) |
 | `index.html` | Teks *Tentang kami*, angka statistik, alamat dan jam cabang (semua yang bertanda `[...]`) |
 | `privasi.html` | Tanggal, kontak, dan tinjauan legal |
 | `robots.txt`, `sitemap.xml` | Sudah memakai `www.ejms.co.id`; tambahkan halaman baru ke sitemap |
