@@ -1,4 +1,4 @@
-# Website Katalog PT. Esa Jaya (prototipe)
+# Website Katalog PT. Esa Jaya Mulia Sentosa (prototipe)
 
 Website katalog statis: daftar produk dengan pencarian dan filter kategori, tombol "Tanya harga via WhatsApp"
 di setiap produk, profil perusahaan, kontak cabang, dan kebijakan privasi.

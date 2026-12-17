@@ -24,7 +24,7 @@
   function pasangTombolWA(root) {
     root.querySelectorAll(".js-wa").forEach((a) => {
       if (!adaWA) { a.hidden = true; return; }
-      a.href = linkWA(a.dataset.pesan || "Halo PT. Esa Jaya");
+      a.href = linkWA(a.dataset.pesan || "Halo PT. Esa Jaya Mulia Sentosa");
     });
   }
 
@@ -36,7 +36,7 @@
   }
 
   function kartuProduk(p) {
-    const pesan = "Halo PT. Esa Jaya, saya ingin menanyakan produk: " + p.nama + " (" + p.kode + ")";
+    const pesan = "Halo PT. Esa Jaya Mulia Sentosa, saya ingin menanyakan produk: " + p.nama + " (" + p.kode + ")";
     const spek = el("ul", { class: "spec" },
       (p.spesifikasi || []).map((s) => el("li", { text: s })));
     return el("article", { class: "card product" }, [

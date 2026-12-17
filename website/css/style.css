@@ -125,4 +125,8 @@ h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
 @media (max-width: 600px) {
   .topbar nav { gap: .9rem; font-size: .9rem; }
   .hero { padding: 3.5rem 0 3rem; }
+  .brand span { font-size: .85rem; line-height: 1.2; max-width: 8.5rem; }
+}
+@media (max-width: 380px) {
+  .topbar nav { gap: .7rem; font-size: .85rem; }
 }
