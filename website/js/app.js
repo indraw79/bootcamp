@@ -3,6 +3,7 @@
 (function () {
   const cfg = window.ESA_CONFIG || {};
   const nomor = String(cfg.nomorWhatsApp || "").replace(/\D/g, "");
+  const adaWA = /^62\d{8,13}$/.test(nomor);
 
   function linkWA(pesan) {
     return "https://wa.me/" + nomor + "?text=" + encodeURIComponent(pesan);
@@ -22,6 +23,7 @@
 
   function pasangTombolWA(root) {
     root.querySelectorAll(".js-wa").forEach((a) => {
+      if (!adaWA) { a.hidden = true; return; }
       a.href = linkWA(a.dataset.pesan || "Halo PT. Esa Jaya");
     });
   }
@@ -44,13 +46,15 @@
         el("h3", { text: p.nama }),
         el("p", { class: "muted small", text: "Kode: " + p.kode }),
         spek,
-        el("a", {
-          class: "btn btn-primary btn-block",
-          href: linkWA(pesan),
-          target: "_blank",
-          rel: "noopener noreferrer",
-          text: "Tanya harga via WhatsApp",
-        }),
+        adaWA
+          ? el("a", {
+            class: "btn btn-primary btn-block",
+            href: linkWA(pesan),
+            target: "_blank",
+            rel: "noopener noreferrer",
+            text: "Tanya harga via WhatsApp",
+          })
+          : el("p", { class: "muted small", text: "Hubungi sales kami untuk info harga." }),
       ]),
     ]);
   }
