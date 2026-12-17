@@ -32,6 +32,12 @@ h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
   clip: rect(0 0 0 0); white-space: nowrap;
 }
 
+/* Banner maintenance (hapus saat website sudah lengkap) */
+.maintenance {
+  background: #fff4c2; color: #5c4400; border-bottom: 1px solid #f0d97a;
+  text-align: center; font-size: .9rem; padding: .55rem 1rem; line-height: 1.4;
+}
+
 /* Header */
 .topbar {
   position: sticky; top: 0; z-index: 10;
