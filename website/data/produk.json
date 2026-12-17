@@ -1,50 +1,50 @@
 [
   {
-    "kode": "PIPA-001",
-    "nama": "Pipa PVC AW 1/2 inch",
-    "kategori": "Pipa",
-    "merk": "[Merk]",
-    "spesifikasi": ["Ukuran 1/2 inch", "Panjang 4 meter", "Tipe AW"],
-    "gambar": "img/placeholder.svg"
+    "kode": "[kode]",
+    "nama": "Dcota Seal Tape PTFE 10 m",
+    "kategori": "Perlengkapan Pipa",
+    "merk": "Dcota",
+    "spesifikasi": ["PTFE thread seal tape", "Panjang 10 meter", "Tersedia kemasan toples isi 48"],
+    "gambar": "img/produk/dcota-seal-tape.webp"
   },
   {
-    "kode": "PIPA-002",
-    "nama": "Pipa PVC D 3 inch",
-    "kategori": "Pipa",
-    "merk": "[Merk]",
-    "spesifikasi": ["Ukuran 3 inch", "Panjang 4 meter", "Tipe D"],
-    "gambar": "img/placeholder.svg"
+    "kode": "DT CRES 1/2",
+    "nama": "Dcota Kran Tembok DT CRES 1/2\"",
+    "kategori": "Kran",
+    "merk": "Dcota",
+    "spesifikasi": ["Ukuran 1/2 inch", "Kran tembok"],
+    "gambar": "img/produk/dcota-kran-dt-cres-12.webp"
   },
   {
-    "kode": "PLY-001",
-    "nama": "Plywood 9 mm",
-    "kategori": "Plywood",
-    "merk": "[Merk]",
-    "spesifikasi": ["Tebal 9 mm", "122 x 244 cm"],
-    "gambar": "img/placeholder.svg"
+    "kode": "DFH WH 50",
+    "nama": "Dcota Flexible Hose DFH WH 50 cm",
+    "kategori": "Perlengkapan Pipa",
+    "merk": "Dcota",
+    "spesifikasi": ["Panjang 50 cm", "Warna putih"],
+    "gambar": "img/produk/dcota-flexible-hose-dfh-wh-50.webp"
   },
   {
-    "kode": "PLY-002",
-    "nama": "Plywood 18 mm",
-    "kategori": "Plywood",
-    "merk": "[Merk]",
-    "spesifikasi": ["Tebal 18 mm", "122 x 244 cm"],
-    "gambar": "img/placeholder.svg"
+    "kode": "DJS 01 WH",
+    "nama": "Dcota Jet Shower DJS 01 WH",
+    "kategori": "Kamar Mandi",
+    "merk": "Dcota",
+    "spesifikasi": ["Warna putih", "Satu set dengan selang"],
+    "gambar": "img/produk/dcota-jet-shower-djs-01-wh.webp"
   },
   {
-    "kode": "HPL-001",
-    "nama": "HPL motif kayu [nama motif]",
-    "kategori": "HPL",
-    "merk": "TACO",
-    "spesifikasi": ["122 x 244 cm", "Tebal 0,7 mm", "Finishing [doff/glossy]"],
-    "gambar": "img/placeholder.svg"
+    "kode": "[kode]",
+    "nama": "Walrus Bak Mandi Sudut",
+    "kategori": "Kamar Mandi",
+    "merk": "Walrus",
+    "spesifikasi": ["Model sudut", "Warna biru, pink, putih, krem"],
+    "gambar": "img/produk/walrus-bak-mandi-sudut.webp"
   },
   {
-    "kode": "SMN-001",
-    "nama": "Semen 50 kg",
-    "kategori": "Semen",
-    "merk": "[Merk]",
-    "spesifikasi": ["Isi 50 kg", "Tipe PCC"],
-    "gambar": "img/placeholder.svg"
+    "kode": "[kode]",
+    "nama": "Seagull Tali Tampar",
+    "kategori": "Tali",
+    "merk": "Seagull",
+    "spesifikasi": ["Warna kuning, biru, oranye", "Kemasan gulungan (hank)"],
+    "gambar": "img/produk/seagull-tali-tampar.webp"
   }
 ]

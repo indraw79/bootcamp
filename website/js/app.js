@@ -38,7 +38,7 @@
     const spek = el("ul", { class: "spec" },
       (p.spesifikasi || []).map((s) => el("li", { text: s })));
     return el("article", { class: "card product" }, [
-      el("img", { src: amanGambar(p.gambar), alt: p.nama, loading: "lazy", width: "400", height: "300" }),
+      el("img", { src: amanGambar(p.gambar), alt: p.nama, loading: "lazy", width: "400", height: "400" }),
       el("div", { class: "product-body" }, [
         el("p", { class: "tag", text: p.kategori + (p.merk ? " · " + p.merk : "") }),
         el("h3", { text: p.nama }),

@@ -92,7 +92,7 @@ h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
   overflow: hidden; display: flex; flex-direction: column;
 }
 .contacts .card { padding: 1.25rem; }
-.product img { aspect-ratio: 4 / 3; object-fit: cover; width: 100%; background: var(--latar-alt); }
+.product img { aspect-ratio: 1 / 1; object-fit: contain; width: 100%; background: #fff; border-bottom: 1px solid var(--garis); }
 .product-body { padding: 1rem; display: flex; flex-direction: column; gap: .25rem; flex: 1; }
 .product-body h3 { font-size: 1.05rem; margin: 0; }
 .tag { font-size: .75rem; text-transform: uppercase; letter-spacing: .05em; color: var(--biru); margin: 0; font-weight: 600; }
