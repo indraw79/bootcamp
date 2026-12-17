@@ -38,6 +38,18 @@ h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
   text-align: center; font-size: .9rem; padding: .55rem 1rem; line-height: 1.4;
 }
 
+.hero-grid { display: grid; grid-template-columns: 1fr; gap: 2rem; align-items: center; }
+@media (min-width: 900px) { .hero-grid { grid-template-columns: 1.4fr 1fr; gap: 3rem; } }
+.hero-maintenance {
+  background: #fff4c2; color: #5c4400; border: 2px solid #f0d97a;
+  border-radius: 16px; padding: 1.75rem 1.5rem; text-align: center;
+  box-shadow: 0 12px 30px rgba(0,0,0,.25);
+}
+.hero-maintenance-ikon { font-size: 2.6rem; line-height: 1; margin-bottom: .6rem; }
+.hero-maintenance-judul { font-size: 1.35rem; font-weight: 800; margin: 0 0 .5rem; color: #4a3600; }
+.hero-maintenance p { margin: 0; line-height: 1.5; }
+.hero .hero-maintenance p:not(.hero-maintenance-judul) { font-size: 1rem; }
+
 /* Header */
 .topbar {
   position: sticky; top: 0; z-index: 10;
