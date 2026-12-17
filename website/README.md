@@ -13,7 +13,7 @@ Tidak ada database, login atau formulir, jadi celah serangannya kecil.
 | `img/` | Foto produk (`.webp`/`.jpg`, ± 800×600) dan logo asli (`logo.svg`) |
 | `index.html` | Teks *Tentang kami*, angka statistik, alamat dan jam cabang (semua yang bertanda `[...]`) |
 | `privasi.html` | Tanggal, kontak, dan tinjauan legal |
-| `robots.txt`, `sitemap.xml` | Ganti `www.esajaya.co.id` dengan domain yang dibeli |
+| `robots.txt`, `sitemap.xml` | Sudah memakai `www.ejms.co.id`; tambahkan halaman baru ke sitemap |
 | `.well-known/security.txt` | Email IT untuk laporan celah keamanan |
 
 ### Format produk (`data/produk.json`)

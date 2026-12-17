@@ -1,3 +1,4 @@
-Contact: mailto:[email-IT@esajaya.co.id]
+Contact: mailto:[email-IT]@ejms.co.id
 Expires: 2027-12-31T00:00:00.000Z
 Preferred-Languages: id, en
+Canonical: https://www.ejms.co.id/.well-known/security.txt
