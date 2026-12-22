@@ -156,3 +156,19 @@ h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
 @media (max-width: 380px) {
   .topbar nav { gap: .7rem; font-size: .85rem; }
 }
+
+/* Tentang & kontak */
+#tentang .two-col { align-items: start; }
+#tentang h3 { margin: 1.25rem 0 .4rem; color: var(--biru); }
+.misi { margin: 0; padding-left: 1.2rem; }
+.misi li { margin-bottom: .35rem; }
+.stats strong { font-size: 1.6rem; }
+.nilai { list-style: none; padding: 0; margin: 0; display: grid; gap: .6rem; }
+.nilai li { background: #fff; border: 1px solid var(--garis); border-radius: var(--radius); padding: .75rem 1rem; }
+.nilai strong { display: block; color: var(--biru); }
+.nilai span { font-size: .92rem; }
+.contacts .card a[href^="tel:"] { color: var(--biru); font-weight: 600; }
+.aksi { display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .75rem; }
+.btn-ghost-dark { border: 1px solid var(--biru); color: var(--biru); background: #fff; }
+.btn-ghost-dark:hover { background: #eef3ff; }
+.contacts { grid-template-columns: minmax(0, 560px); }
