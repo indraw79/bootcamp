@@ -146,6 +146,157 @@
     "kode": ""
   },
   {
+    "nama": "Pintu UPVC Rock Door Kaca Frosted",
+    "kategori": "Pintu",
+    "merk": "Rock Door",
+    "tinggi": true,
+    "spesifikasi": [
+      "Ukuran 200 x 70 cm",
+      "Kaca frosted (buram) dua lapis",
+      "Warna putih",
+      "Tahan rayap, anti karat dan tahan air"
+    ],
+    "varian": [
+      {
+        "warna": "8 Panel + Panel Bawah",
+        "gambar": "img/produk/pintu-upvc-rockdoor-frosted-8-panel.webp"
+      },
+      {
+        "warna": "Full Kaca",
+        "gambar": "img/produk/pintu-upvc-rockdoor-frosted-full.webp"
+      }
+    ],
+    "kode": ""
+  },
+  {
+    "nama": "Pintu UPVC Rock Door Film Dua Sisi Putih",
+    "kategori": "Pintu",
+    "merk": "Rock Door",
+    "tinggi": true,
+    "spesifikasi": [
+      "Lapisan film dua sisi",
+      "Warna putih",
+      "8 pilihan model kaca",
+      "Tahan rayap, anti karat dan tahan air"
+    ],
+    "varian": [
+      {
+        "warna": "Model 01",
+        "gambar": "img/produk/pintu-upvc-rockdoor-film-putih-01.webp"
+      },
+      {
+        "warna": "Model 02",
+        "gambar": "img/produk/pintu-upvc-rockdoor-film-putih-02.webp"
+      },
+      {
+        "warna": "Model 03",
+        "gambar": "img/produk/pintu-upvc-rockdoor-film-putih-03.webp"
+      },
+      {
+        "warna": "Model 04",
+        "gambar": "img/produk/pintu-upvc-rockdoor-film-putih-04.webp"
+      },
+      {
+        "warna": "Model 05",
+        "gambar": "img/produk/pintu-upvc-rockdoor-film-putih-05.webp"
+      },
+      {
+        "warna": "Model 06",
+        "gambar": "img/produk/pintu-upvc-rockdoor-film-putih-06.webp"
+      },
+      {
+        "warna": "Model 07",
+        "gambar": "img/produk/pintu-upvc-rockdoor-film-putih-07.webp"
+      },
+      {
+        "warna": "Model 08",
+        "gambar": "img/produk/pintu-upvc-rockdoor-film-putih-08.webp"
+      }
+    ],
+    "kode": ""
+  },
+  {
+    "nama": "Pintu UPVC Rock Door Film Dua Sisi Hitam",
+    "kategori": "Pintu",
+    "merk": "Rock Door",
+    "tinggi": true,
+    "spesifikasi": [
+      "Lapisan film dua sisi",
+      "Warna hitam",
+      "8 pilihan model kaca",
+      "Tahan rayap, anti karat dan tahan air"
+    ],
+    "varian": [
+      {
+        "warna": "Model 01",
+        "gambar": "img/produk/pintu-upvc-rockdoor-film-hitam-01.webp"
+      },
+      {
+        "warna": "Model 02",
+        "gambar": "img/produk/pintu-upvc-rockdoor-film-hitam-02.webp"
+      },
+      {
+        "warna": "Model 03",
+        "gambar": "img/produk/pintu-upvc-rockdoor-film-hitam-03.webp"
+      },
+      {
+        "warna": "Model 04",
+        "gambar": "img/produk/pintu-upvc-rockdoor-film-hitam-04.webp"
+      },
+      {
+        "warna": "Model 05",
+        "gambar": "img/produk/pintu-upvc-rockdoor-film-hitam-05.webp"
+      },
+      {
+        "warna": "Model 06",
+        "gambar": "img/produk/pintu-upvc-rockdoor-film-hitam-06.webp"
+      },
+      {
+        "warna": "Model 07",
+        "gambar": "img/produk/pintu-upvc-rockdoor-film-hitam-07.webp"
+      },
+      {
+        "warna": "Model 08",
+        "gambar": "img/produk/pintu-upvc-rockdoor-film-hitam-08.webp"
+      }
+    ],
+    "kode": ""
+  },
+  {
+    "nama": "Pintu UPVC Rock Door Motif",
+    "kategori": "Pintu",
+    "merk": "Rock Door",
+    "tinggi": true,
+    "spesifikasi": [
+      "Kaca dengan 8 pilihan motif",
+      "Warna putih dan hitam",
+      "Tahan rayap, anti karat dan tahan air"
+    ],
+    "varian": [
+      {
+        "warna": "Putih Motif 1",
+        "gambar": "img/produk/pintu-upvc-rockdoor-motif-putih-1.webp"
+      },
+      {
+        "warna": "Putih Motif 2",
+        "gambar": "img/produk/pintu-upvc-rockdoor-motif-putih-2.webp"
+      },
+      {
+        "warna": "Hitam Motif 1",
+        "gambar": "img/produk/pintu-upvc-rockdoor-motif-hitam-1.webp"
+      },
+      {
+        "warna": "Hitam Motif 2",
+        "gambar": "img/produk/pintu-upvc-rockdoor-motif-hitam-2.webp"
+      },
+      {
+        "warna": "8 Pilihan Motif",
+        "gambar": "img/produk/pintu-upvc-rockdoor-motif-pilihan.webp"
+      }
+    ],
+    "kode": ""
+  },
+  {
     "nama": "Pintu PVC Motif Marmer (Eternity Premium)",
     "kategori": "Pintu",
     "merk": "Eternity",
