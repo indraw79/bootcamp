@@ -146,6 +146,33 @@
     "kode": ""
   },
   {
+    "nama": "Pintu UPVC Rock Door Full Papan",
+    "kategori": "Pintu",
+    "merk": "Rock Door",
+    "tinggi": true,
+    "spesifikasi": [
+      "Ukuran 200 x 70 cm",
+      "Full papan tanpa kaca",
+      "Warna putih",
+      "Tahan rayap, anti karat dan tahan air"
+    ],
+    "varian": [
+      {
+        "warna": "Panel Horizontal Lebar",
+        "gambar": "img/produk/pintu-upvc-rockdoor-full-papan-lebar.webp"
+      },
+      {
+        "warna": "Panel Polos",
+        "gambar": "img/produk/pintu-upvc-rockdoor-full-papan-polos.webp"
+      },
+      {
+        "warna": "Panel Horizontal Rapat",
+        "gambar": "img/produk/pintu-upvc-rockdoor-full-papan-rapat.webp"
+      }
+    ],
+    "kode": ""
+  },
+  {
     "nama": "Pintu UPVC Rock Door Kaca Frosted",
     "kategori": "Pintu",
     "merk": "Rock Door",
