@@ -314,3 +314,9 @@ h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
 @media (max-width: 480px) { .brand-nama { white-space: nowrap; } }
 @media (max-width: 380px) { .topbar nav { gap: .5rem; font-size: .8rem; } .brand-nama { font-size: .78rem; } .brand img { width: 30px; height: 30px; } }
 @media (max-width: 340px) { .topbar nav { gap: .4rem; font-size: .72rem; } .brand-nama { font-size: .7rem; } .brand { gap: .3rem; } .brand img { width: 26px; height: 26px; } .topbar .wrap { width: calc(100% - 1rem); } }
+.chips-baris { display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; }
+.chip-taco { display: inline-flex; align-items: center; gap: .45rem; text-decoration: none; color: #fff; font-weight: 600;
+  background: linear-gradient(90deg, #1d1d1b, #3a1a14); border-color: transparent; box-shadow: 0 6px 14px rgba(239,68,35,.25); }
+.chip-taco img { height: 14px; width: auto; }
+.chip-taco:hover { background: linear-gradient(90deg, #ef4423, #c81e1e); border-color: transparent; }
+main section[id] { scroll-margin-top: 72px; }
