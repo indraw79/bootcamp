@@ -273,3 +273,44 @@ h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
 .footer::before { content: ""; position: absolute; inset: 0 0 auto 0; height: 4px;
   background: linear-gradient(90deg, var(--biru), var(--ungu), var(--hijau), var(--kuning), var(--oranye)); }
 @media (prefers-reduced-motion: reduce) { .product, .topbar nav a::after { transition: none; } .product:hover { transform: none; } }
+
+/* TACO */
+.taco-pita { display: inline-flex; align-items: center; gap: .55rem; margin: 0 0 .9rem .4rem; padding: .3rem .8rem .3rem .6rem;
+  border-radius: 999px; background: rgba(0,0,0,.25); border: 1px solid rgba(255,255,255,.25); color: #fff; text-decoration: none;
+  font-size: .85rem; font-weight: 600; vertical-align: top; }
+.taco-pita img { height: 18px; width: auto; }
+.hero-badge .b5 { --d: #ef4423; }
+.taco { background: linear-gradient(180deg, #fff, #fff6f3); }
+.taco-kepala { display: grid; gap: 1.25rem; align-items: center; grid-template-columns: 1fr; margin-bottom: 1.75rem; }
+@media (min-width: 760px) { .taco-kepala { grid-template-columns: 220px 1fr; gap: 2rem; } }
+.taco-logo { width: 200px; height: auto; padding: 1rem 1.2rem; background: #fff; border-radius: 16px; box-shadow: 0 10px 26px rgba(31,41,51,.1); }
+.taco-resmi { display: inline-block; margin: 0 0 .5rem; padding: .3rem .75rem; border-radius: 999px; font-size: .85rem; font-weight: 700;
+  color: #fff; background: linear-gradient(90deg, #ef4423, #c81e1e); }
+.taco-kepala p:last-child { margin: 0; max-width: 62ch; }
+.taco-grid { display: grid; gap: 1.25rem; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); }
+.taco-kartu { background: #fff; border: 1px solid var(--garis); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column;
+  transition: transform .15s, box-shadow .15s; }
+.taco-kartu:hover { transform: translateY(-3px); box-shadow: 0 14px 30px rgba(31,41,51,.12); }
+.taco-sampul img { width: 100%; height: auto; aspect-ratio: 418 / 600; object-fit: cover; }
+.taco-isi { padding: 1rem; display: flex; flex-direction: column; gap: .2rem; flex: 1; }
+.taco-isi h3 { font-size: 1.05rem; margin: 0; }
+.taco-isi .tag { color: #c81e1e; }
+.taco-isi .muted { margin: 0 0 .75rem; }
+.taco-aksi { margin-top: auto; display: grid; gap: .45rem; }
+.btn-taco { background: #1d1d1b; color: #fff; }
+.btn-taco:hover { background: #ef4423; }
+.btn-kecil { padding: .55rem 1rem; font-size: .92rem; }
+@media (max-width: 480px) { .topbar nav { gap: .7rem; font-size: .92rem; } }
+@media (prefers-reduced-motion: reduce) { .taco-kartu { transition: none; } .taco-kartu:hover { transform: none; } }
+.taco-ukuran { font-size: .78rem; color: #9aa5b1; }
+.br-hp { display: none; }
+@media (max-width: 480px) {
+  .br-hp { display: inline; }
+  .brand { gap: .45rem; }
+  .brand img { width: 34px; height: 34px; }
+  .brand-nama { font-size: .82rem; line-height: 1.2; }
+  .topbar nav { gap: .6rem; font-size: .85rem; }
+}
+@media (max-width: 480px) { .brand-nama { white-space: nowrap; } }
+@media (max-width: 380px) { .topbar nav { gap: .5rem; font-size: .8rem; } .brand-nama { font-size: .78rem; } .brand img { width: 30px; height: 30px; } }
+@media (max-width: 340px) { .topbar nav { gap: .4rem; font-size: .72rem; } .brand-nama { font-size: .7rem; } .brand { gap: .3rem; } .brand img { width: 26px; height: 26px; } .topbar .wrap { width: calc(100% - 1rem); } }
