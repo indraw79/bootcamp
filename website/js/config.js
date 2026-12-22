@@ -4,5 +4,5 @@
 window.ESA_CONFIG = Object.freeze({
   // Nomor WhatsApp format internasional tanpa "+" dan tanpa spasi, contoh "6281234567890".
   // Selama kosong, semua tombol WhatsApp disembunyikan.
-  nomorWhatsApp: "",
+  nomorWhatsApp: "628155501249",
 });
