@@ -11,12 +11,16 @@
     ],
     "varian": [
       {
+        "warna": "Abu",
+        "gambar": "img/produk/pintu-eternity-abu.webp"
+      },
+      {
         "warna": "Beige",
         "gambar": "img/produk/pintu-eternity-beige.webp"
       },
       {
-        "warna": "Coklat Kayu",
-        "gambar": "img/produk/pintu-eternity-coklat-kayu.webp"
+        "warna": "Biru",
+        "gambar": "img/produk/pintu-eternity-biru.webp"
       },
       {
         "warna": "Hijau",
@@ -33,6 +37,10 @@
       {
         "warna": "Putih",
         "gambar": "img/produk/pintu-eternity-putih.webp"
+      },
+      {
+        "warna": "Coklat Kayu",
+        "gambar": "img/produk/pintu-eternity-coklat-kayu.webp"
       }
     ],
     "kode": ""
@@ -51,6 +59,10 @@
       {
         "warna": "Abu",
         "gambar": "img/produk/pintu-kaca-oval-abu.webp"
+      },
+      {
+        "warna": "Biru",
+        "gambar": "img/produk/pintu-kaca-oval-biru.webp"
       },
       {
         "warna": "Hijau",
@@ -90,10 +102,6 @@
         "gambar": "img/produk/pintu-yomura-biru.webp"
       },
       {
-        "warna": "Coklat Kayu",
-        "gambar": "img/produk/pintu-yomura-coklat-kayu.webp"
-      },
-      {
         "warna": "Hijau",
         "gambar": "img/produk/pintu-yomura-hijau.webp"
       },
@@ -108,6 +116,10 @@
       {
         "warna": "Putih",
         "gambar": "img/produk/pintu-yomura-putih.webp"
+      },
+      {
+        "warna": "Coklat Kayu",
+        "gambar": "img/produk/pintu-yomura-coklat-kayu.webp"
       }
     ],
     "kode": ""
@@ -223,16 +235,16 @@
     ],
     "varian": [
       {
-        "warna": "0,3 Kaca",
-        "gambar": "img/produk/pintu-galvalum-batavia-03-kaca.webp"
-      },
-      {
         "warna": "0,4",
         "gambar": "img/produk/pintu-galvalum-batavia-04.webp"
       },
       {
         "warna": "0,4 Kaca",
         "gambar": "img/produk/pintu-galvalum-batavia-04-kaca.webp"
+      },
+      {
+        "warna": "0,3 Kaca",
+        "gambar": "img/produk/pintu-galvalum-batavia-03-kaca.webp"
       }
     ],
     "kode": ""
@@ -251,12 +263,12 @@
         "gambar": "img/produk/pintu-galvalum-plafon-putih.webp"
       },
       {
-        "warna": "Kaca Samping Putih",
-        "gambar": "img/produk/pintu-galvalum-plafon-kaca-samping-putih.webp"
-      },
-      {
         "warna": "Kaca Samping Coklat",
         "gambar": "img/produk/pintu-galvalum-plafon-kaca-samping-coklat.webp"
+      },
+      {
+        "warna": "Kaca Samping Putih",
+        "gambar": "img/produk/pintu-galvalum-plafon-kaca-samping-putih.webp"
       }
     ],
     "kode": ""
