@@ -331,3 +331,11 @@ main section[id] { scroll-margin-top: 72px; }
 .ke-atas:hover { filter: brightness(1.12); }
 .ke-atas:focus-visible { outline: 3px solid var(--kuning, #f2b705); outline-offset: 3px; }
 @media (prefers-reduced-motion: reduce) { .ke-atas { transition: none; } }
+
+/* Instagram */
+.btn-ig { display: inline-flex; align-items: center; gap: .5rem; color: #fff; border: 0;
+  background: linear-gradient(45deg, #f9a825 0%, #ee2a7b 45%, #8134af 75%, #515bd4 100%); box-shadow: 0 6px 16px rgba(238,42,123,.28); }
+.btn-ig:hover { filter: brightness(1.08); color: #fff; }
+.btn-ig svg { flex: none; }
+.footer-link { display: flex; flex-wrap: wrap; gap: 1.25rem; align-items: center; }
+.footer-ig { display: inline-flex; align-items: center; gap: .4rem; }
