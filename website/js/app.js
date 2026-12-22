@@ -134,3 +134,18 @@
         "Katalog gagal dimuat. Silakan hubungi kami lewat WhatsApp.";
     });
 })();
+
+// Tombol kembali ke atas
+(() => {
+  const b = document.querySelector(".ke-atas");
+  if (!b) return;
+  const cek = () => b.classList.toggle("tampil", window.scrollY > 600);
+  window.addEventListener("scroll", cek, { passive: true });
+  cek();
+  b.addEventListener("click", (e) => {
+    e.preventDefault();
+    const halus = !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    window.scrollTo({ top: 0, behavior: halus ? "smooth" : "auto" });
+    history.replaceState(null, "", location.pathname + location.search);
+  });
+})();
