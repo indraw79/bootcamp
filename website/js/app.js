@@ -35,28 +35,56 @@
       : "img/placeholder.svg";
   }
 
+  function adaKode(p) {
+    // Kode kosong atau masih placeholder seperti "[kode]" tidak ditampilkan.
+    return typeof p.kode === "string" && p.kode.trim() !== "" && !p.kode.startsWith("[");
+  }
+
   function kartuProduk(p) {
-    const pesan = "Halo PT. Esa Jaya Mulia Sentosa, saya ingin menanyakan produk: " + p.nama + " (" + p.kode + ")";
+    const varian = Array.isArray(p.varian) ? p.varian.filter((v) => v && v.warna) : [];
+    let pilihan = varian[0] || null;
+    const label = () => p.nama + (adaKode(p) ? " (" + p.kode + ")" : "") + (pilihan ? " - " + pilihan.warna : "");
+
+    const img = el("img", {
+      src: amanGambar(pilihan ? pilihan.gambar : p.gambar),
+      alt: pilihan ? p.nama + " " + pilihan.warna : p.nama,
+      loading: "lazy", width: "400", height: p.tinggi ? "667" : "400",
+    });
+
     const spek = el("ul", { class: "spec" },
       (p.spesifikasi || []).map((s) => el("li", { text: s })));
-    return el("article", { class: "card product" }, [
-      el("img", { src: amanGambar(p.gambar), alt: p.nama, loading: "lazy", width: "400", height: "400" }),
-      el("div", { class: "product-body" }, [
-        el("p", { class: "tag", text: p.kategori + (p.merk ? " · " + p.merk : "") }),
-        el("h3", { text: p.nama }),
-        el("p", { class: "muted small", text: "Kode: " + p.kode }),
-        spek,
-        adaWA
-          ? el("a", {
-            class: "btn btn-primary btn-block",
-            href: linkWA(pesan),
-            target: "_blank",
-            rel: "noopener noreferrer",
-            text: "Tanya harga via WhatsApp",
-          })
-          : el("p", { class: "muted small", text: "Hubungi sales kami untuk info harga." }),
-      ]),
-    ]);
+
+    const tombolWA = adaWA
+      ? el("a", { class: "btn btn-primary btn-block", target: "_blank", rel: "noopener noreferrer", text: "Tanya harga via WhatsApp" })
+      : el("p", { class: "muted small", text: "Hubungi sales kami untuk info harga." });
+    const perbaruiWA = () => {
+      if (adaWA) tombolWA.href = linkWA("Halo PT. Esa Jaya Mulia Sentosa, saya ingin menanyakan produk: " + label());
+    };
+    perbaruiWA();
+
+    const isi = [
+      el("p", { class: "tag", text: p.kategori + (p.merk ? " · " + p.merk : "") }),
+      el("h3", { text: p.nama }),
+    ];
+    if (adaKode(p)) isi.push(el("p", { class: "muted small", text: "Kode: " + p.kode }));
+
+    if (varian.length > 1) {
+      const tombol = varian.map((v) => {
+        const b = el("button", { type: "button", class: "varian", "aria-pressed": String(v === pilihan), text: v.warna });
+        b.addEventListener("click", () => {
+          pilihan = v;
+          img.src = amanGambar(v.gambar);
+          img.alt = p.nama + " " + v.warna;
+          tombol.forEach((t, i) => t.setAttribute("aria-pressed", String(varian[i] === v)));
+          perbaruiWA();
+        });
+        return b;
+      });
+      isi.push(el("div", { class: "varian-list", role: "group", "aria-label": "Pilihan " + p.nama }, tombol));
+    }
+    isi.push(spek, tombolWA);
+
+    return el("article", { class: "card product" + (p.tinggi ? " tinggi" : "") }, [img, el("div", { class: "product-body" }, isi)]);
   }
 
   let semua = [];
@@ -66,7 +94,8 @@
     const q = document.getElementById("cari").value.trim().toLowerCase();
     const hasil = semua.filter((p) =>
       (kategoriAktif === "Semua" || p.kategori === kategoriAktif) &&
-      (!q || (p.nama + " " + p.kode + " " + (p.merk || "")).toLowerCase().includes(q)));
+      (!q || [p.nama, p.kode, p.merk, p.kategori, ...(p.varian || []).map((v) => v.warna)]
+        .join(" ").toLowerCase().includes(q)));
     const wadah = document.getElementById("daftar-produk");
     wadah.replaceChildren(...hasil.map(kartuProduk));
     document.getElementById("jumlah").textContent = hasil.length + " produk";

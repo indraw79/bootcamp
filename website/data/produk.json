@@ -1,10 +1,318 @@
 [
   {
+    "nama": "Pintu PVC Eternity",
+    "kategori": "Pintu",
+    "merk": "Eternity",
+    "tinggi": true,
+    "spesifikasi": [
+      "Pintu PVC polos dengan ventilasi",
+      "Cocok untuk kamar mandi",
+      "Pilih warna di bawah foto"
+    ],
+    "varian": [
+      {
+        "warna": "Beige",
+        "gambar": "img/produk/pintu-eternity-beige.webp"
+      },
+      {
+        "warna": "Coklat Kayu",
+        "gambar": "img/produk/pintu-eternity-coklat-kayu.webp"
+      },
+      {
+        "warna": "Hijau",
+        "gambar": "img/produk/pintu-eternity-hijau.webp"
+      },
+      {
+        "warna": "Ivory",
+        "gambar": "img/produk/pintu-eternity-ivory.webp"
+      },
+      {
+        "warna": "Pink",
+        "gambar": "img/produk/pintu-eternity-pink.webp"
+      },
+      {
+        "warna": "Putih",
+        "gambar": "img/produk/pintu-eternity-putih.webp"
+      }
+    ],
+    "kode": ""
+  },
+  {
+    "nama": "Pintu PVC Kaca Oval",
+    "kategori": "Pintu",
+    "merk": "Eternity",
+    "tinggi": true,
+    "spesifikasi": [
+      "Pintu PVC dengan kaca oval bermotif",
+      "Dengan ventilasi",
+      "Pilih warna di bawah foto"
+    ],
+    "varian": [
+      {
+        "warna": "Abu",
+        "gambar": "img/produk/pintu-kaca-oval-abu.webp"
+      },
+      {
+        "warna": "Hijau",
+        "gambar": "img/produk/pintu-kaca-oval-hijau.webp"
+      },
+      {
+        "warna": "Ivory",
+        "gambar": "img/produk/pintu-kaca-oval-ivory.webp"
+      },
+      {
+        "warna": "Pink",
+        "gambar": "img/produk/pintu-kaca-oval-pink.webp"
+      },
+      {
+        "warna": "Putih",
+        "gambar": "img/produk/pintu-kaca-oval-putih.webp"
+      }
+    ],
+    "kode": ""
+  },
+  {
+    "nama": "Pintu PVC Yomura",
+    "kategori": "Pintu",
+    "merk": "Yomura",
+    "tinggi": true,
+    "spesifikasi": [
+      "Pintu PVC polos",
+      "Pilih warna di bawah foto"
+    ],
+    "varian": [
+      {
+        "warna": "Abu",
+        "gambar": "img/produk/pintu-yomura-abu.webp"
+      },
+      {
+        "warna": "Biru",
+        "gambar": "img/produk/pintu-yomura-biru.webp"
+      },
+      {
+        "warna": "Coklat Kayu",
+        "gambar": "img/produk/pintu-yomura-coklat-kayu.webp"
+      },
+      {
+        "warna": "Hijau",
+        "gambar": "img/produk/pintu-yomura-hijau.webp"
+      },
+      {
+        "warna": "Ivory",
+        "gambar": "img/produk/pintu-yomura-ivory.webp"
+      },
+      {
+        "warna": "Pink",
+        "gambar": "img/produk/pintu-yomura-pink.webp"
+      },
+      {
+        "warna": "Putih",
+        "gambar": "img/produk/pintu-yomura-putih.webp"
+      }
+    ],
+    "kode": ""
+  },
+  {
+    "nama": "Pintu UPVC Deisen",
+    "kategori": "Pintu",
+    "merk": "Deisen",
+    "tinggi": true,
+    "spesifikasi": [
+      "Pintu UPVC",
+      "Tersedia beberapa model"
+    ],
+    "varian": [
+      {
+        "warna": "Coklat",
+        "gambar": "img/produk/pintu-deisen-coklat.webp"
+      },
+      {
+        "warna": "Putih",
+        "gambar": "img/produk/pintu-deisen-putih.webp"
+      }
+    ],
+    "kode": ""
+  },
+  {
+    "nama": "Pintu PVC Motif Marmer (Eternity Premium)",
+    "kategori": "Pintu",
+    "merk": "Eternity",
+    "spesifikasi": [
+      "Pintu PVC motif marmer",
+      "Seri Eternity Premium"
+    ],
+    "gambar": "img/produk/pintu-plafon-pvc.webp",
+    "kode": ""
+  },
+  {
+    "nama": "Pintu Aluminium Rock Door",
+    "kategori": "Pintu",
+    "merk": "Rock Door",
+    "tinggi": true,
+    "spesifikasi": [
+      "Rangka aluminium",
+      "Pilihan kaca penuh atau setengah"
+    ],
+    "varian": [
+      {
+        "warna": "Full Kaca",
+        "gambar": "img/produk/pintu-rockdoor-full-kaca.webp"
+      },
+      {
+        "warna": "Kaca Setengah",
+        "gambar": "img/produk/pintu-rockdoor-kaca-setengah.webp"
+      }
+    ],
+    "kode": ""
+  },
+  {
+    "nama": "Pintu Galvalum 0,25",
+    "kategori": "Pintu",
+    "tinggi": true,
+    "spesifikasi": [
+      "Pintu galvalum tebal 0,25 mm",
+      "Dengan kaca motif di bagian atas"
+    ],
+    "varian": [
+      {
+        "warna": "Biru",
+        "gambar": "img/produk/pintu-galvalum-025-biru.webp"
+      },
+      {
+        "warna": "Coklat",
+        "gambar": "img/produk/pintu-galvalum-025-coklat.webp"
+      },
+      {
+        "warna": "Silver",
+        "gambar": "img/produk/pintu-galvalum-025-silver.webp"
+      }
+    ],
+    "kode": ""
+  },
+  {
+    "nama": "Pintu Galvalum 0,35",
+    "kategori": "Pintu",
+    "spesifikasi": [
+      "Pintu galvalum tebal 0,35 mm",
+      "Dengan kaca motif di samping"
+    ],
+    "varian": [
+      {
+        "warna": "Biru",
+        "gambar": "img/produk/pintu-galvalum-035-biru.webp"
+      },
+      {
+        "warna": "Coklat",
+        "gambar": "img/produk/pintu-galvalum-035-coklat.webp"
+      },
+      {
+        "warna": "Silver",
+        "gambar": "img/produk/pintu-galvalum-035-silver.webp"
+      }
+    ],
+    "kode": ""
+  },
+  {
+    "nama": "Pintu Galvalum Batavia",
+    "kategori": "Pintu",
+    "tinggi": true,
+    "spesifikasi": [
+      "Model jalusi (krepyak)",
+      "Tebal 0,3 mm dan 0,4 mm",
+      "Pilihan dengan kaca motif"
+    ],
+    "varian": [
+      {
+        "warna": "0,3 Kaca",
+        "gambar": "img/produk/pintu-galvalum-batavia-03-kaca.webp"
+      },
+      {
+        "warna": "0,4",
+        "gambar": "img/produk/pintu-galvalum-batavia-04.webp"
+      },
+      {
+        "warna": "0,4 Kaca",
+        "gambar": "img/produk/pintu-galvalum-batavia-04-kaca.webp"
+      }
+    ],
+    "kode": ""
+  },
+  {
+    "nama": "Pintu Galvalum Plafon",
+    "kategori": "Pintu",
+    "tinggi": true,
+    "spesifikasi": [
+      "Pintu galvalum panel plafon PVC",
+      "Pilihan kaca samping"
+    ],
+    "varian": [
+      {
+        "warna": "Putih",
+        "gambar": "img/produk/pintu-galvalum-plafon-putih.webp"
+      },
+      {
+        "warna": "Kaca Samping Putih",
+        "gambar": "img/produk/pintu-galvalum-plafon-kaca-samping-putih.webp"
+      },
+      {
+        "warna": "Kaca Samping Coklat",
+        "gambar": "img/produk/pintu-galvalum-plafon-kaca-samping-coklat.webp"
+      }
+    ],
+    "kode": ""
+  },
+  {
+    "nama": "Genteng ASA",
+    "kategori": "Atap & Genteng",
+    "spesifikasi": [
+      "Genteng lembaran ASA",
+      "Warna merah"
+    ],
+    "gambar": "img/produk/genteng-asa-merah.webp",
+    "kode": ""
+  },
+  {
+    "nama": "Tandon Air Rock Tank Super",
+    "kategori": "Tandon",
+    "merk": "Rock Tank",
+    "spesifikasi": [
+      "Ber-SNI",
+      "Tersedia beberapa ukuran dan warna"
+    ],
+    "varian": [
+      {
+        "warna": "375 L",
+        "gambar": "img/produk/tandon-rocktank-375.webp"
+      },
+      {
+        "warna": "740 L",
+        "gambar": "img/produk/tandon-rocktank-740.webp"
+      },
+      {
+        "warna": "1000 L Oranye",
+        "gambar": "img/produk/tandon-rocktank-1000-oranye.webp"
+      },
+      {
+        "warna": "1000 L Hitam",
+        "gambar": "img/produk/tandon-rocktank-1000-hitam.webp"
+      },
+      {
+        "warna": "Semua Ukuran",
+        "gambar": "img/produk/tandon-rocktank-semua.webp"
+      }
+    ],
+    "kode": ""
+  },
+  {
     "kode": "[kode]",
     "nama": "Dcota Seal Tape PTFE 10 m",
     "kategori": "Perlengkapan Pipa",
     "merk": "Dcota",
-    "spesifikasi": ["PTFE thread seal tape", "Panjang 10 meter", "Tersedia kemasan toples isi 48"],
+    "spesifikasi": [
+      "PTFE thread seal tape",
+      "Panjang 10 meter",
+      "Tersedia kemasan toples isi 48"
+    ],
     "gambar": "img/produk/dcota-seal-tape.webp"
   },
   {
@@ -12,7 +320,10 @@
     "nama": "Dcota Kran Tembok DT CRES 1/2\"",
     "kategori": "Kran",
     "merk": "Dcota",
-    "spesifikasi": ["Ukuran 1/2 inch", "Kran tembok"],
+    "spesifikasi": [
+      "Ukuran 1/2 inch",
+      "Kran tembok"
+    ],
     "gambar": "img/produk/dcota-kran-dt-cres-12.webp"
   },
   {
@@ -20,7 +331,10 @@
     "nama": "Dcota Flexible Hose DFH WH 50 cm",
     "kategori": "Perlengkapan Pipa",
     "merk": "Dcota",
-    "spesifikasi": ["Panjang 50 cm", "Warna putih"],
+    "spesifikasi": [
+      "Panjang 50 cm",
+      "Warna putih"
+    ],
     "gambar": "img/produk/dcota-flexible-hose-dfh-wh-50.webp"
   },
   {
@@ -28,7 +342,10 @@
     "nama": "Dcota Jet Shower DJS 01 WH",
     "kategori": "Kamar Mandi",
     "merk": "Dcota",
-    "spesifikasi": ["Warna putih", "Satu set dengan selang"],
+    "spesifikasi": [
+      "Warna putih",
+      "Satu set dengan selang"
+    ],
     "gambar": "img/produk/dcota-jet-shower-djs-01-wh.webp"
   },
   {
@@ -36,7 +353,10 @@
     "nama": "Walrus Bak Mandi Sudut",
     "kategori": "Kamar Mandi",
     "merk": "Walrus",
-    "spesifikasi": ["Model sudut", "Warna biru, pink, putih, krem"],
+    "spesifikasi": [
+      "Model sudut",
+      "Warna biru, pink, putih, krem"
+    ],
     "gambar": "img/produk/walrus-bak-mandi-sudut.webp"
   },
   {
@@ -44,7 +364,10 @@
     "nama": "Seagull Tali Tampar",
     "kategori": "Tali",
     "merk": "Seagull",
-    "spesifikasi": ["Warna kuning, biru, oranye", "Kemasan gulungan (hank)"],
+    "spesifikasi": [
+      "Warna kuning, biru, oranye",
+      "Kemasan gulungan (hank)"
+    ],
     "gambar": "img/produk/seagull-tali-tampar.webp"
   }
 ]
