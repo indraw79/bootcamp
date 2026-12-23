@@ -131,16 +131,29 @@
     "tinggi": true,
     "spesifikasi": [
       "Pintu UPVC",
-      "Tersedia beberapa model"
+      "Pilihan warna coklat dan putih",
+      "Model panel polos, panel tengah dan kaca samping"
     ],
     "varian": [
       {
-        "warna": "Coklat",
-        "gambar": "img/produk/pintu-deisen-coklat.webp"
+        "warna": "Coklat Panel Polos",
+        "gambar": "img/produk/pintu-deisen-coklat-polos.webp"
       },
       {
-        "warna": "Putih",
-        "gambar": "img/produk/pintu-deisen-putih.webp"
+        "warna": "Coklat Panel Tengah",
+        "gambar": "img/produk/pintu-deisen-coklat-panel-tengah.webp"
+      },
+      {
+        "warna": "Coklat Kaca Samping",
+        "gambar": "img/produk/pintu-deisen-coklat-kaca.webp"
+      },
+      {
+        "warna": "Putih Panel Polos",
+        "gambar": "img/produk/pintu-deisen-putih-polos.webp"
+      },
+      {
+        "warna": "Putih Panel Tengah",
+        "gambar": "img/produk/pintu-deisen-putih-panel-tengah.webp"
       }
     ],
     "kode": ""
