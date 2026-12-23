@@ -339,3 +339,17 @@ main section[id] { scroll-margin-top: 72px; }
 .btn-ig svg { flex: none; }
 .footer-link { display: flex; flex-wrap: wrap; gap: 1.25rem; align-items: center; }
 .footer-ig { display: inline-flex; align-items: center; gap: .4rem; }
+
+/* Header HP: menu pindah ke baris kedua supaya tidak tumpang tindih (juga saat ukuran huruf HP diperbesar) */
+:root { color-scheme: only light; }
+@media (max-width: 640px) {
+  .topbar-inner { height: auto; flex-wrap: wrap; row-gap: .35rem; padding: .55rem 0 .6rem; }
+  .brand { gap: .5rem; min-width: 0; }
+  .brand img { width: 34px; height: 34px; }
+  .brand-nama, .brand span { white-space: normal; max-width: none; font-size: 1rem; line-height: 1.2; }
+  .topbar nav { width: 100%; flex-wrap: wrap; gap: .25rem .95rem; font-size: .92rem; }
+  .topbar nav a { white-space: nowrap; flex: none; }
+}
+@media (max-width: 640px) { main section[id] { scroll-margin-top: 120px; } }
+.hero-grid > *, .hero .wrap > * { min-width: 0; } .hero h1, .hero .eyebrow, .hero .lead { overflow-wrap: anywhere; }
+.grid > *, .kontak-grid > * { min-width: 0; } .kontak-kartu p, .kontak-kartu h3 { overflow-wrap: anywhere; }
