@@ -216,6 +216,63 @@
   pasangTombolWA(document);
   document.getElementById("cari").addEventListener("input", render);
 
+  // ---------- Promo (data/promo.json) ----------
+  // Promo tampil otomatis hanya di antara tanggal "mulai" dan "selesai".
+  function tanggal(s, akhirHari) {
+    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(String(s || ""));
+    if (!m) return null;
+    return akhirHari ? new Date(+m[1], m[2] - 1, +m[3], 23, 59, 59) : new Date(+m[1], m[2] - 1, +m[3]);
+  }
+
+  function tampilkanPromo(daftar) {
+    const kini = new Date();
+    const aktif = (Array.isArray(daftar) ? daftar : []).filter((p) => {
+      const a = tanggal(p.mulai), z = tanggal(p.selesai, true);
+      return p && p.judul && a && z && kini >= a && kini <= z && amanGambar(p.gambar) !== "img/placeholder.svg";
+    });
+    if (!aktif.length) return;
+    const pesan = (p) => p.pesanWA || "Halo PT. Esa Jaya Mulia Sentosa, saya tertarik dengan " + p.judul + ".";
+    const fmt = (s) => tanggal(s).toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" });
+
+    document.getElementById("promo-daftar").replaceChildren(...aktif.map((p) => {
+      const img = el("img", { src: amanGambar(p.gambar), alt: p.judul, loading: "lazy", width: "900", height: "1600" });
+      const isi = [
+        el("h3", { text: p.judul }),
+        el("p", { text: p.ringkas || "" }),
+        el("p", { class: "promo-periode", text: "Berlaku sampai " + fmt(p.selesai) }),
+      ];
+      if (adaWA) isi.push(el("a", { class: "btn btn-primary", href: linkWA(pesan(p)), target: "_blank", rel: "noopener noreferrer", text: "Pesan via WhatsApp" }));
+      return el("article", { class: "promo-kartu" }, [el("div", { class: "promo-gambar" }, [img]), el("div", { class: "promo-isi" }, isi)]);
+    }));
+    document.getElementById("promo").hidden = false;
+    document.querySelectorAll(".nav-promo").forEach((a) => { a.hidden = false; });
+
+    // Popup sekali per kunjungan (per sesi browser).
+    const pop = document.getElementById("promo-pop");
+    let sudah = false;
+    try { sudah = sessionStorage.getItem("promoDilihat") === "1"; } catch (e) { /* abaikan */ }
+    if (!pop || sudah || typeof pop.showModal !== "function") return;
+    const p = aktif[0];
+    const gambar = pop.querySelector("img");
+    gambar.src = amanGambar(p.gambar);
+    gambar.alt = p.judul;
+    const wa = pop.querySelector(".js-promo-wa");
+    if (adaWA) wa.href = linkWA(pesan(p)); else wa.hidden = true;
+    const tutup = () => { pop.close(); try { sessionStorage.setItem("promoDilihat", "1"); } catch (e) { /* abaikan */ } };
+    pop.querySelector(".promo-tutup").addEventListener("click", tutup);
+    pop.querySelector(".promo-nanti").addEventListener("click", tutup);
+    pop.querySelector(".promo-pop-gambar").addEventListener("click", tutup);
+    wa.addEventListener("click", tutup);
+    pop.addEventListener("cancel", tutup);
+    pop.addEventListener("click", (e) => { if (e.target === pop) tutup(); });
+    setTimeout(() => { if (!document.querySelector("dialog[open]")) pop.showModal(); }, 1200);
+  }
+
+  fetch("data/promo.json", { credentials: "omit" })
+    .then((r) => (r.ok ? r.json() : []))
+    .then(tampilkanPromo)
+    .catch(() => {});
+
   fetch("data/produk.json", { credentials: "omit" })
     .then((r) => {
       if (!r.ok) throw new Error("HTTP " + r.status);
