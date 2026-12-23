@@ -478,33 +478,120 @@
     "kode": ""
   },
   {
-    "nama": "Tandon Air Rock Tank Super",
+    "nama": "Tandon Air Rock Tank Super Oranye",
     "kategori": "Tandon",
     "merk": "Rock Tank",
     "spesifikasi": [
       "Ber-SNI",
-      "Tersedia beberapa ukuran dan warna"
+      "Warna oranye",
+      "Ukuran 250, 375, 550, 740, 1000 liter"
     ],
     "varian": [
       {
+        "warna": "Semua ukuran",
+        "gambar": "img/produk/tandon-rocktank-oranye-semua.webp"
+      },
+      {
+        "warna": "250 L",
+        "gambar": "img/produk/tandon-rocktank-oranye-250.webp"
+      },
+      {
         "warna": "375 L",
-        "gambar": "img/produk/tandon-rocktank-375.webp"
+        "gambar": "img/produk/tandon-rocktank-oranye-375.webp"
+      },
+      {
+        "warna": "550 L",
+        "gambar": "img/produk/tandon-rocktank-oranye-550.webp"
       },
       {
         "warna": "740 L",
-        "gambar": "img/produk/tandon-rocktank-740.webp"
+        "gambar": "img/produk/tandon-rocktank-oranye-740.webp"
       },
       {
-        "warna": "1000 L Oranye",
-        "gambar": "img/produk/tandon-rocktank-1000-oranye.webp"
+        "warna": "1000 L",
+        "gambar": "img/produk/tandon-rocktank-oranye-1000.webp"
+      }
+    ],
+    "kode": ""
+  },
+  {
+    "nama": "Tandon Air Rock Tank Super Kuning",
+    "kategori": "Tandon",
+    "merk": "Rock Tank",
+    "spesifikasi": [
+      "Ber-SNI",
+      "Warna kuning",
+      "Ukuran 220, 250, 375, 550, 740, 1000 liter"
+    ],
+    "varian": [
+      {
+        "warna": "Semua ukuran",
+        "gambar": "img/produk/tandon-rocktank-kuning-semua.webp"
       },
       {
-        "warna": "1000 L Hitam",
-        "gambar": "img/produk/tandon-rocktank-1000-hitam.webp"
+        "warna": "220 L",
+        "gambar": "img/produk/tandon-rocktank-kuning-220.webp"
       },
       {
-        "warna": "Semua Ukuran",
-        "gambar": "img/produk/tandon-rocktank-semua.webp"
+        "warna": "250 L",
+        "gambar": "img/produk/tandon-rocktank-kuning-250.webp"
+      },
+      {
+        "warna": "375 L",
+        "gambar": "img/produk/tandon-rocktank-kuning-375.webp"
+      },
+      {
+        "warna": "550 L",
+        "gambar": "img/produk/tandon-rocktank-kuning-550.webp"
+      },
+      {
+        "warna": "740 L",
+        "gambar": "img/produk/tandon-rocktank-kuning-740.webp"
+      },
+      {
+        "warna": "1000 L",
+        "gambar": "img/produk/tandon-rocktank-kuning-1000.webp"
+      }
+    ],
+    "kode": ""
+  },
+  {
+    "nama": "Tandon Air Rock Tank Super Hitam",
+    "kategori": "Tandon",
+    "merk": "Rock Tank",
+    "spesifikasi": [
+      "Ber-SNI",
+      "Warna hitam",
+      "Ukuran 220, 250, 375, 550, 740, 1000 liter"
+    ],
+    "varian": [
+      {
+        "warna": "Semua ukuran",
+        "gambar": "img/produk/tandon-rocktank-hitam-semua.webp"
+      },
+      {
+        "warna": "220 L",
+        "gambar": "img/produk/tandon-rocktank-hitam-220.webp"
+      },
+      {
+        "warna": "250 L",
+        "gambar": "img/produk/tandon-rocktank-hitam-250.webp"
+      },
+      {
+        "warna": "375 L",
+        "gambar": "img/produk/tandon-rocktank-hitam-375.webp"
+      },
+      {
+        "warna": "550 L",
+        "gambar": "img/produk/tandon-rocktank-hitam-550.webp"
+      },
+      {
+        "warna": "740 L",
+        "gambar": "img/produk/tandon-rocktank-hitam-740.webp"
+      },
+      {
+        "warna": "1000 L",
+        "gambar": "img/produk/tandon-rocktank-hitam-1000.webp"
       }
     ],
     "kode": ""
