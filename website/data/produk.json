@@ -2,6 +2,7 @@
   {
     "nama": "Pintu PVC Eternity",
     "kategori": "Pintu",
+    "sub": "Pintu PVC",
     "merk": "Eternity",
     "tinggi": true,
     "spesifikasi": [
@@ -48,6 +49,7 @@
   {
     "nama": "Pintu PVC Kaca Oval",
     "kategori": "Pintu",
+    "sub": "Pintu PVC",
     "merk": "Eternity",
     "tinggi": true,
     "spesifikasi": [
@@ -86,6 +88,7 @@
   {
     "nama": "Pintu PVC Yomura",
     "kategori": "Pintu",
+    "sub": "Pintu PVC",
     "merk": "Yomura",
     "tinggi": true,
     "spesifikasi": [
@@ -127,6 +130,7 @@
   {
     "nama": "Pintu UPVC Deisen",
     "kategori": "Pintu",
+    "sub": "Pintu UPVC",
     "merk": "Deisen",
     "tinggi": true,
     "spesifikasi": [
@@ -161,6 +165,7 @@
   {
     "nama": "Pintu UPVC Rock Door Full Papan",
     "kategori": "Pintu",
+    "sub": "Pintu UPVC",
     "merk": "Rock Door",
     "tinggi": true,
     "spesifikasi": [
@@ -188,6 +193,7 @@
   {
     "nama": "Pintu UPVC Rock Door Kaca Frosted",
     "kategori": "Pintu",
+    "sub": "Pintu UPVC",
     "merk": "Rock Door",
     "tinggi": true,
     "spesifikasi": [
@@ -211,6 +217,7 @@
   {
     "nama": "Pintu UPVC Rock Door Film Dua Sisi Putih",
     "kategori": "Pintu",
+    "sub": "Pintu UPVC",
     "merk": "Rock Door",
     "tinggi": true,
     "spesifikasi": [
@@ -259,6 +266,7 @@
   {
     "nama": "Pintu UPVC Rock Door Film Dua Sisi Hitam",
     "kategori": "Pintu",
+    "sub": "Pintu UPVC",
     "merk": "Rock Door",
     "tinggi": true,
     "spesifikasi": [
@@ -307,6 +315,7 @@
   {
     "nama": "Pintu UPVC Rock Door Motif",
     "kategori": "Pintu",
+    "sub": "Pintu UPVC",
     "merk": "Rock Door",
     "tinggi": true,
     "spesifikasi": [
@@ -342,6 +351,7 @@
   {
     "nama": "Pintu PVC Motif Marmer (Eternity Premium)",
     "kategori": "Pintu",
+    "sub": "Pintu PVC",
     "merk": "Eternity",
     "spesifikasi": [
       "Pintu PVC motif marmer",
@@ -353,6 +363,7 @@
   {
     "nama": "Pintu Aluminium Rock Door",
     "kategori": "Pintu",
+    "sub": "Pintu Aluminium",
     "merk": "Rock Door",
     "tinggi": true,
     "spesifikasi": [
@@ -374,6 +385,7 @@
   {
     "nama": "Pintu Galvalum 0,25",
     "kategori": "Pintu",
+    "sub": "Pintu Galvalum",
     "tinggi": true,
     "spesifikasi": [
       "Pintu galvalum tebal 0,25 mm",
@@ -398,6 +410,7 @@
   {
     "nama": "Pintu Galvalum 0,35",
     "kategori": "Pintu",
+    "sub": "Pintu Galvalum",
     "spesifikasi": [
       "Pintu galvalum tebal 0,35 mm",
       "Dengan kaca motif di samping"
@@ -421,6 +434,7 @@
   {
     "nama": "Pintu Galvalum Batavia",
     "kategori": "Pintu",
+    "sub": "Pintu Galvalum",
     "tinggi": true,
     "spesifikasi": [
       "Model jalusi (krepyak)",
@@ -446,6 +460,7 @@
   {
     "nama": "Pintu Galvalum Plafon",
     "kategori": "Pintu",
+    "sub": "Pintu Galvalum",
     "tinggi": true,
     "spesifikasi": [
       "Pintu galvalum panel plafon PVC",
@@ -470,6 +485,7 @@
   {
     "nama": "Genteng ASA",
     "kategori": "Atap & Genteng",
+    "sub": "Genteng ASA",
     "spesifikasi": [
       "Genteng lembaran ASA",
       "Warna merah"
@@ -480,6 +496,7 @@
   {
     "nama": "Tandon Air Rock Tank Super Oranye",
     "kategori": "Tandon",
+    "sub": "Tandon Air",
     "merk": "Rock Tank",
     "spesifikasi": [
       "Ber-SNI",
@@ -517,6 +534,7 @@
   {
     "nama": "Tandon Air Rock Tank Super Kuning",
     "kategori": "Tandon",
+    "sub": "Tandon Air",
     "merk": "Rock Tank",
     "spesifikasi": [
       "Ber-SNI",
@@ -558,6 +576,7 @@
   {
     "nama": "Tandon Air Rock Tank Super Hitam",
     "kategori": "Tandon",
+    "sub": "Tandon Air",
     "merk": "Rock Tank",
     "spesifikasi": [
       "Ber-SNI",
@@ -600,6 +619,7 @@
     "kode": "[kode]",
     "nama": "Dcota Seal Tape PTFE 10 m",
     "kategori": "Perlengkapan Pipa",
+    "sub": "Perlengkapan Pipa",
     "merk": "Dcota",
     "spesifikasi": [
       "PTFE thread seal tape",
@@ -612,6 +632,7 @@
     "kode": "DT CRES 1/2",
     "nama": "Dcota Kran Tembok DT CRES 1/2\"",
     "kategori": "Kran",
+    "sub": "Kran",
     "merk": "Dcota",
     "spesifikasi": [
       "Ukuran 1/2 inch",
@@ -623,6 +644,7 @@
     "kode": "DFH WH 50",
     "nama": "Dcota Flexible Hose DFH WH 50 cm",
     "kategori": "Perlengkapan Pipa",
+    "sub": "Perlengkapan Pipa",
     "merk": "Dcota",
     "spesifikasi": [
       "Panjang 50 cm",
@@ -634,6 +656,7 @@
     "kode": "DJS 01 WH",
     "nama": "Dcota Jet Shower DJS 01 WH",
     "kategori": "Kamar Mandi",
+    "sub": "Shower",
     "merk": "Dcota",
     "spesifikasi": [
       "Warna putih",
@@ -645,6 +668,7 @@
     "kode": "[kode]",
     "nama": "Walrus Bak Mandi Sudut",
     "kategori": "Kamar Mandi",
+    "sub": "Bak Mandi",
     "merk": "Walrus",
     "spesifikasi": [
       "Model sudut",
@@ -656,6 +680,7 @@
     "kode": "[kode]",
     "nama": "Seagull Tali Tampar",
     "kategori": "Tali",
+    "sub": "Tali Tampar",
     "merk": "Seagull",
     "spesifikasi": [
       "Warna kuning, biru, oranye",

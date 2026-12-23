@@ -23,11 +23,21 @@
         <span class="brand-nama">PT. Esa Jaya Mulia Sentosa</span>
       </a>
       <nav aria-label="Menu utama">
+        <button type="button" class="tombol-kategori" aria-expanded="false" aria-controls="menu-kategori">Kategori <span aria-hidden="true">▾</span></button>
         <a href="#produk">Produk</a>
         <a href="#taco">TACO</a>
         <a href="#tentang">Tentang</a>
         <a href="#kontak">Kontak</a>
       </nav>
+    </div>
+    <div id="menu-kategori" class="mega" hidden>
+      <div class="wrap mega-isi">
+        <div class="mega-grup" id="mega-grup"></div>
+        <a class="mega-unggulan" href="#produk" data-sub="Pintu UPVC">
+          <img src="img/produk/pintu-upvc-rockdoor-motif-putih-1.webp" alt="" width="240" height="400" loading="lazy">
+          <span class="mega-unggulan-teks"><small>Produk unggulan</small>Pintu UPVC Rock Door</span>
+        </a>
+      </div>
     </div>
   </header>
 
@@ -84,8 +94,9 @@
             <p>PT. Esa Jaya Mulia Sentosa adalah distributor resmi produk TACO. Lihat katalog lengkap motif dan spesifikasi HPL, lantai vinyl, lantai SPC dan panel dinding TACO di bawah ini, lalu hubungi sales kami untuk info stok dan harga.</p>
           </div>
         </div>
+        <p class="taco-saring" id="taco-saring" hidden><span></span> <button type="button" class="chip">Tampilkan semua ✕</button></p>
         <div class="taco-grid">
-          <article class="taco-kartu">
+          <article class="taco-kartu" data-jenis="hpl">
             <a class="taco-sampul" href="katalog/taco/taco-hpl-essential.pdf" target="_blank" rel="noopener"><img src="img/taco/taco-hpl-essential.webp" alt="Sampul katalog TACO HPL Essential (Edisi Praktis)" width="418" height="600" loading="lazy"></a>
             <div class="taco-isi">
               <p class="tag">HPL / laminasi</p>
@@ -97,7 +108,7 @@
               </div>
             </div>
           </article>
-          <article class="taco-kartu">
+          <article class="taco-kartu" data-jenis="hpl">
             <a class="taco-sampul" href="katalog/taco/taco-hpl-laminates-2025-2026.pdf" target="_blank" rel="noopener"><img src="img/taco/taco-hpl-laminates-2025-2026.webp" alt="Sampul katalog TACO Katalog Laminates 2025/2026" width="418" height="600" loading="lazy"></a>
             <div class="taco-isi">
               <p class="tag">HPL / laminasi</p>
@@ -109,7 +120,7 @@
               </div>
             </div>
           </article>
-          <article class="taco-kartu">
+          <article class="taco-kartu" data-jenis="vinyl">
             <a class="taco-sampul" href="katalog/taco/taco-lite-200.pdf" target="_blank" rel="noopener"><img src="img/taco/taco-lite-200.webp" alt="Sampul katalog TACO Lite 200" width="418" height="600" loading="lazy"></a>
             <div class="taco-isi">
               <p class="tag">Luxury Vinyl Flooring</p>
@@ -121,7 +132,7 @@
               </div>
             </div>
           </article>
-          <article class="taco-kartu">
+          <article class="taco-kartu" data-jenis="vinyl">
             <a class="taco-sampul" href="katalog/taco/taco-perform-300.pdf" target="_blank" rel="noopener"><img src="img/taco/taco-perform-300.webp" alt="Sampul katalog TACO Perform 300" width="418" height="600" loading="lazy"></a>
             <div class="taco-isi">
               <p class="tag">Luxury Vinyl Flooring</p>
@@ -133,7 +144,7 @@
               </div>
             </div>
           </article>
-          <article class="taco-kartu">
+          <article class="taco-kartu" data-jenis="vinyl">
             <a class="taco-sampul" href="katalog/taco/taco-perform-300-xl.pdf" target="_blank" rel="noopener"><img src="img/taco/taco-perform-300-xl.webp" alt="Sampul katalog TACO Perform 300 XL" width="418" height="600" loading="lazy"></a>
             <div class="taco-isi">
               <p class="tag">Luxury Vinyl Flooring</p>
@@ -145,7 +156,7 @@
               </div>
             </div>
           </article>
-          <article class="taco-kartu">
+          <article class="taco-kartu" data-jenis="spc">
             <a class="taco-sampul" href="katalog/taco/taco-ultracore-500-spc.pdf" target="_blank" rel="noopener"><img src="img/taco/taco-ultracore-500-spc.webp" alt="Sampul katalog TACO Ultracore 500 SPC" width="418" height="600" loading="lazy"></a>
             <div class="taco-isi">
               <p class="tag">Luxury SPC Flooring</p>
@@ -157,7 +168,7 @@
               </div>
             </div>
           </article>
-          <article class="taco-kartu">
+          <article class="taco-kartu" data-jenis="spc">
             <a class="taco-sampul" href="katalog/taco/taco-ultracore-500-spc-herringbone.pdf" target="_blank" rel="noopener"><img src="img/taco/taco-ultracore-500-spc-herringbone.webp" alt="Sampul katalog TACO Ultracore 500 SPC Herringbone" width="418" height="600" loading="lazy"></a>
             <div class="taco-isi">
               <p class="tag">Luxury SPC Flooring</p>
@@ -169,7 +180,7 @@
               </div>
             </div>
           </article>
-          <article class="taco-kartu">
+          <article class="taco-kartu" data-jenis="spc">
             <a class="taco-sampul" href="katalog/taco/taco-nexacore-600-spc.pdf" target="_blank" rel="noopener"><img src="img/taco/taco-nexacore-600-spc.webp" alt="Sampul katalog TACO Nexacore 600 SPC" width="418" height="600" loading="lazy"></a>
             <div class="taco-isi">
               <p class="tag">Luxury SPC Flooring</p>
@@ -181,7 +192,7 @@
               </div>
             </div>
           </article>
-          <article class="taco-kartu">
+          <article class="taco-kartu" data-jenis="vinyl">
             <a class="taco-sampul" href="katalog/taco/taco-eco-flooring-2mm.pdf" target="_blank" rel="noopener"><img src="img/taco/taco-eco-flooring-2mm.webp" alt="Sampul katalog TACO Eco Flooring 2 mm" width="418" height="600" loading="lazy"></a>
             <div class="taco-isi">
               <p class="tag">Super Vinyl Plank</p>
@@ -193,7 +204,7 @@
               </div>
             </div>
           </article>
-          <article class="taco-kartu">
+          <article class="taco-kartu" data-jenis="vinyl">
             <a class="taco-sampul" href="katalog/taco/taco-eco-flooring-3mm.pdf" target="_blank" rel="noopener"><img src="img/taco/taco-eco-flooring-3mm.webp" alt="Sampul katalog TACO Eco Flooring 3 mm" width="418" height="600" loading="lazy"></a>
             <div class="taco-isi">
               <p class="tag">Super Vinyl Plank</p>
@@ -205,7 +216,7 @@
               </div>
             </div>
           </article>
-          <article class="taco-kartu">
+          <article class="taco-kartu" data-jenis="spc">
             <a class="taco-sampul" href="katalog/taco/taco-eco-flooring-5mm.pdf" target="_blank" rel="noopener"><img src="img/taco/taco-eco-flooring-5mm.webp" alt="Sampul katalog TACO Eco Flooring 5 mm" width="418" height="600" loading="lazy"></a>
             <div class="taco-isi">
               <p class="tag">Super SPC dengan IXPE</p>
@@ -217,7 +228,7 @@
               </div>
             </div>
           </article>
-          <article class="taco-kartu">
+          <article class="taco-kartu" data-jenis="panel">
             <a class="taco-sampul" href="katalog/taco/taco-fideco-3d-wall-panel-wide-panel.pdf" target="_blank" rel="noopener"><img src="img/taco/taco-fideco-3d-wall-panel-wide-panel.webp" alt="Sampul katalog TACO FIDECO 3D Wall Panel dan Wide Panel" width="418" height="600" loading="lazy"></a>
             <div class="taco-isi">
               <p class="tag">Panel dinding</p>
